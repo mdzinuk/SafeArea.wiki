@@ -25,4 +25,4 @@ In iOS 11.0 Apple introduced these two properties `safeAreaInsets and safeAreaLa
 | ![Unsafe portrait](https://github.com/mdzinuk/SafeArea/blob/master/Resources/unsafe-uiview-portrait.png)         | ![Unsafe landscape left](https://github.com/mdzinuk/SafeArea/blob/master/Resources/unsafe-uiview-landscape-left.png)        |  ![Unsafe landscape right](https://github.com/mdzinuk/SafeArea/blob/master/Resources/unsafe-uiview-landscape-right.png)       |
 
 
-
+Continue...

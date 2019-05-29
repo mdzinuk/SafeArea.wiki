@@ -24,5 +24,10 @@ In iOS 11.0 Apple introduced these two properties `safeAreaInsets and safeAreaLa
 |----------|---------|---------|
 | ![Unsafe portrait](https://github.com/mdzinuk/SafeArea/blob/master/Resources/unsafe-uiview-portrait.png)         | ![Unsafe landscape left](https://github.com/mdzinuk/SafeArea/blob/master/Resources/unsafe-uiview-landscape-left.png)        |  ![Unsafe landscape right](https://github.com/mdzinuk/SafeArea/blob/master/Resources/unsafe-uiview-landscape-right.png)       |
 
+So, enabling safe area from storyboard and constants to safe area inset will fix the issues for UIView
 
-Continue...
+| adding constant | Safe area portrait | Safe Area Landscape left| Safe Area Landscape right|
+|----------|---------|---------|---------|
+| ![Constant added](https://github.com/mdzinuk/SafeArea/blob/master/Resources/turnon%20safe%20area.png)         | ![Safe port](https://github.com/mdzinuk/SafeArea/blob/master/Resources/safe-uiview-portrait.png)        |  ![Safe landscape left](https://github.com/mdzinuk/SafeArea/blob/master/Resources/safe-uiview-landscape-left.png)       |  ![Safe landscape right](https://github.com/mdzinuk/SafeArea/blob/master/Resources/safe-uiview-landscape-right.png)       |
+
+Continue ...

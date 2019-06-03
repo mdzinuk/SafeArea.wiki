@@ -31,3 +31,15 @@ So, enabling safe area from storyboard and constants to safe area inset will fix
 | ![Constant added](https://github.com/mdzinuk/SafeArea/blob/master/Resources/turnon%20safe%20area.png)         | ![Safe port](https://github.com/mdzinuk/SafeArea/blob/master/Resources/safe-uiview-portrait.png)        |  ![Safe landscape left](https://github.com/mdzinuk/SafeArea/blob/master/Resources/safe-uiview-landscape-left.png)       |  ![Safe landscape right](https://github.com/mdzinuk/SafeArea/blob/master/Resources/safe-uiview-landscape-right.png)       |
 
 Continue ...
+
+label1.translatesAutoresizingMaskIntoConstraints =  false
+label2.translatesAutoresizingMaskIntoConstraints = false
+
+NSLayoutConstraint.activate([
+label1.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor),
+            label1.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor),
+            label1.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor),
+            label2.leftAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leftAnchor),
+            label2.rightAnchor.constraint(equalTo: view.safeAreaLayoutGuide.rightAnchor),
+            label2.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor)
+])

@@ -30,16 +30,37 @@ So, enabling safe area from storyboard and constants to safe area inset will fix
 |----------|---------|---------|---------|
 | ![Constant added](https://github.com/mdzinuk/SafeArea/blob/master/Resources/turnon%20safe%20area.png)         | ![Safe port](https://github.com/mdzinuk/SafeArea/blob/master/Resources/safe-uiview-portrait.png)        |  ![Safe landscape left](https://github.com/mdzinuk/SafeArea/blob/master/Resources/safe-uiview-landscape-left.png)       |  ![Safe landscape right](https://github.com/mdzinuk/SafeArea/blob/master/Resources/safe-uiview-landscape-right.png)       |
 
-Continue ...
+or using auto layout:
 
+```
 label1.translatesAutoresizingMaskIntoConstraints =  false
 label2.translatesAutoresizingMaskIntoConstraints = false
-
 NSLayoutConstraint.activate([
-label1.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor),
-            label1.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor),
-            label1.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor),
-            label2.leftAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leftAnchor),
-            label2.rightAnchor.constraint(equalTo: view.safeAreaLayoutGuide.rightAnchor),
-            label2.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor)
+     label1.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor),
+     label1.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor),
+     label1.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor),
+     label2.leftAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leftAnchor),
+     label2.rightAnchor.constraint(equalTo: view.safeAreaLayoutGuide.rightAnchor),
+     label2.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor)
 ])
+```
+> For our example we've to reset all constants first 
+
+### UIViewController
+In iOS 11 UIViewController has a new property with func:
+```
+@available(iOS 11.0, *)
+open var additionalSafeAreaInsets: UIEdgeInsets
+
+open func safeAreaInsetsDidChange()
+open func viewSafeAreaInsetsDidChange()
+```
+These two methods are call When additional safe area insets or safe area insets are changed by the system.
+
+AdditionalSafeAreaInsets insets can be used to add extra padding over the safe areas.
+```
+additionalSafeAreaInsets.top = 20.0
+additionalSafeAreaInsets.left = 16.0
+additionalSafeAreaInsets.bottom = 20.0
+additionalSafeAreaInsets.right = 16.0
+```

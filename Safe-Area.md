@@ -64,11 +64,18 @@ additionalSafeAreaInsets.left = 16.0
 additionalSafeAreaInsets.bottom = 20.0
 additionalSafeAreaInsets.right = 16.0
 ```
+| Safe UIViewController portrait | Safe UIViewController landscape|
+|----------|---------|
+| ![Safe portrait](https://github.com/mdzinuk/SafeArea/blob/master/Resources/safe-uiviewcontroller-portrait.png)         | ![Safe landscape](https://github.com/mdzinuk/SafeArea/blob/master/Resources/safe-uiviewcontroller-right.png)        |
 
-### UITableViewController
+### UITableView
 A yellow table-header with a label and some default cells are added to the the table.The header and the cells content view frame is changed in landscape orientation but the cell and the separator frames aren’t changed. It’s a default behavior which can be managed by the new UITableView’s insetsContentViewsToSafeArea property:
 
 ```
 @available(iOS 11.0, *)
 open var insetsContentViewsToSafeArea: Bool
 ```
+| Safe UITableView portrait | Safe UITableView landscape|
+|----------|---------|
+| ![Safe portrait](https://github.com/mdzinuk/SafeArea/blob/master/Resources/safe-uivtablecontroller-portrait.png)         | ![Safe landscape](https://github.com/mdzinuk/SafeArea/blob/master/Resources/safe-uivtablecontroller-landscape.png)        |
+

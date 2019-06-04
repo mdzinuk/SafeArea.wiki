@@ -64,3 +64,11 @@ additionalSafeAreaInsets.left = 16.0
 additionalSafeAreaInsets.bottom = 20.0
 additionalSafeAreaInsets.right = 16.0
 ```
+
+### UITableViewController
+A yellow table-header with a label and some default cells are added to the the table.The header and the cells content view frame is changed in landscape orientation but the cell and the separator frames aren’t changed. It’s a default behavior which can be managed by the new UITableView’s insetsContentViewsToSafeArea property:
+
+```
+@available(iOS 11.0, *)
+open var insetsContentViewsToSafeArea: Bool
+```

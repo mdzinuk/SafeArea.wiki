@@ -79,3 +79,5 @@ open var insetsContentViewsToSafeArea: Bool
 |----------|---------|
 | ![Safe portrait](https://github.com/mdzinuk/SafeArea/blob/master/Resources/safe-uivtablecontroller-portrait.png)         | ![Safe landscape](https://github.com/mdzinuk/SafeArea/blob/master/Resources/safe-uivtablecontroller-landscape.png)        |
 
+## Agenda
+![Safe Area Demo](https://github.com/mdzinuk/SafeArea/blob/master/Resources/demo.gif)

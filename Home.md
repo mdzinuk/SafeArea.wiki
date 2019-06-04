@@ -78,4 +78,5 @@ open var insetsContentViewsToSafeArea: Bool
 
 ## Example
 ![Safe Area Demo](https://github.com/mdzinuk/SafeArea/blob/master/Resources/demo.gif)
+
 `Xcode Version 10.2.1, Swift 5, Deployment Target 12.2`

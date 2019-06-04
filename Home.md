@@ -10,12 +10,13 @@ We will discuss about
 * UITableView
 
 ### UIView
-`@available(iOS 11.0, *)`
-`open var safeAreaInsets: UIEdgeInsets { get }`
+```
+@available(iOS 11.0, *)
+open var safeAreaInsets: UIEdgeInsets { get }
 
-`@available(iOS 11.0, *)`
-`open var safeAreaLayoutGuide: UILayoutGuide { get }`
-
+@available(iOS 11.0, *)
+open var safeAreaLayoutGuide: UILayoutGuide { get }
+```
 In iOS 11.0 Apple introduced these two properties `safeAreaInsets and safeAreaLayoutGuide` to protect control from all around the sides, basically The iPhone X has the top and the bottom safe area insets in portrait orientation. Left, right and bottom insets in landscape orientation.
 
 | Unsafe Area portrait | Unsafe Area Landscape left| Unsafe Area Landscape right|
